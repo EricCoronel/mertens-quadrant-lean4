@@ -1,0 +1,11 @@
+name = "FareySmithJordan"
+version = "1.0.0"
+defaultTargets = ["FareySmithJordan"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc1"
+
+[[lean_lib]]
+name = "FareySmithJordan"

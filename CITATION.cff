@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "A First-Quadrant L²-Energy Equivalence for the Mertens Function and an Orthogonal Obstruction for Odd Rademacher Waves"
+message: "If you use or build upon this formalization, please cite it using the metadata from this file."
+type: software
+version: "1.0.0"
+date-released: "2026-12-18"
+license: Apache-2.0
+authors:
+  - family-names: "Coronel"
+    given-names: "Eric N."
+    orcid: "https://orcid.org/0009-0003-3132-7882"
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - analytic number theory
+  - Mertens function
+  - Riemann Hypothesis
+  - Franel-Landau theorem
+  - Smith-Jordan kernel
+  - Rademacher functions
+abstract: >-
+  A complete, sorry-free Lean 4 / Mathlib formalization establishing a Franel-Landau-type
+  equivalence between the critical Mertens bound |B(N)| = O_eps(N^(1/2+eps)) and the
+  L^2([0, 1/4]) quadratic energy of the odd-octave parity flow, via Ramanujan-Kluyver
+  projections, Rademacher wave decomposition, and the Smith-Jordan GCD kernel, together
+  with an exact L^2 orthogonal obstruction lower bound of sqrt(2)/(2*pi) for approximating
+  the zero-level wave by odd echoes c >= 3.

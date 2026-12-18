@@ -1,0 +1,24 @@
+import FareySmithJordan
+
+#print axioms FareySmithJordan.primality_criterion_omega
+#print axioms FareySmithJordan.ramanujan_projection_eq_moebius
+#print axioms FareySmithJordan.reflection_moebius_four
+#print axioms FareySmithJordan.reflection_moebius_two_odd
+#print axioms FareySmithJordan.mertens_reduction_odd_octave
+#print axioms FareySmithJordan.quadrant_integral_exact
+#print axioms FareySmithJordan.mertens_sum_div_eq_one
+#print axioms FareySmithJordan.odd_subfrontier_cancellation
+#print axioms FareySmithJordan.rademacher_pointwise_decomp
+#print axioms FareySmithJordan.contraction_gamma_lt_one
+#print axioms FareySmithJordan.rademacher_inner_product
+#print axioms FareySmithJordan.smith_jordan_echo_bound
+#print axioms FareySmithJordan.zfast_energy_bound
+#print axioms FareySmithJordan.unimodular_sign_alternation
+#print axioms FareySmithJordan.unimodular_contact_forces_alternation
+#print axioms FareySmithJordan.critical_mertens_and_franel_closure
+#print axioms FareySmithJordan.mertens_le_sqrt_quadrant_energy
+#print axioms FareySmithJordan.quadrant_energy_implies_mertens
+#print axioms FareySmithJordan.mertens_iff_quadrant_energy
+#print axioms FareySmithJordan.rademacher_orthog_sin
+#print axioms FareySmithJordan.level_zero_orthogonal_obstruction
+#print axioms FareySmithJordan.level_zero_orthogonal_obstruction_sqrt

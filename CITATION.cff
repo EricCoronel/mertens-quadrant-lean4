@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "A First-Quadrant L²-Energy Equivalence for the Mertens Function and an Orthogonal Property for Odd Rademacher Waves"
+title: "A First-Quadrant L²-Energy Equivalence for the Mertens Function and an Orthogonality Property for Odd Rademacher Waves"
 message: "If you use or build upon this formalization, please cite it using the metadata from this file."
 type: software
 version: "1.0.0"
@@ -24,5 +24,5 @@ abstract: >-
   equivalence between the critical Mertens bound |B(N)| = O_eps(N^(1/2+eps)) and the
   L^2([0, 1/4]) quadratic energy of the odd-octave parity flow, via Ramanujan-Kluyver
   projections, Rademacher wave decomposition, and the Smith-Jordan GCD kernel, together
-  with an exact L^2 orthogonal obstruction lower bound of sqrt(2)/(2*pi) for approximating
+  with an exact L^2 orthogonality property lower bound of sqrt(2)/(2*pi) for approximating
   the zero-level wave by odd echoes c >= 3.

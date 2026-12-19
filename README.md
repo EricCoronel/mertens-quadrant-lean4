@@ -1,7 +1,7 @@
 ---
 modified: 2026-12-18T16:03:36-03:00
 ---
-# A First-Quadrant $L^2$-Energy Equivalence for the Mertens Function and an Orthogonal Property for Odd Rademacher Waves
+# A First-Quadrant $L^2$-Energy Equivalence for the Mertens Function and an Orthogonality Property for Odd Rademacher Waves
 
 
 **Author:** Eric N. Coronel  
@@ -13,7 +13,7 @@ modified: 2026-12-18T16:03:36-03:00
 
 ## Overview
 
-This repository contains a machine-verified Lean 4 / Mathlib formalization (`FareySmithJordan.lean`) of a geometric-spectral reformulation of the critical Mertens bound $|B(N)| = O_\varepsilon(N^{1/2+\varepsilon})$ (equivalent to the Riemann Hypothesis) on the first quadrant $[0, 1/4]$, together with an exact $L^2([0, 1/4])$ orthogonal obstruction theorem for odd Rademacher echoes.
+This repository contains a machine-verified Lean 4 / Mathlib formalization (`FareySmithJordan.lean`) of a geometric-spectral reformulation of the critical Mertens bound $|B(N)| = O_\varepsilon(N^{1/2+\varepsilon})$ (equivalent to the Riemann Hypothesis) on the first quadrant $[0, 1/4]$, together with an exact $L^2([0, 1/4])$ orthogonality property theorem for odd Rademacher echoes.
 
 Specifically, the formalization proves:
 

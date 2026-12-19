@@ -1,7 +1,7 @@
 ---
 modified: 2026-12-18T16:03:36-03:00
 ---
-# A First-Quadrant $L^2$-Energy Equivalence for the Mertens Function and an Orthogonal Obstruction for Odd Rademacher Waves
+# A First-Quadrant $L^2$-Energy Equivalence for the Mertens Function and an Orthogonal Property for Odd Rademacher Waves
 
 
 **Author:** Eric N. Coronel  
